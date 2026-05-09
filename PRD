@@ -1,0 +1,34 @@
+# 📝 To-Do List App
+
+A simple and responsive To-Do List application built using HTML, CSS, and JavaScript. This app helps users manage daily tasks efficiently by allowing them to add, complete, and delete tasks.
+
+---
+
+## 🚀 Features
+
+- ➕ Add new tasks
+- ✅ Mark tasks as completed
+- 🗑️ Delete tasks
+- 💾 Save tasks using Local Storage
+- 📱 Responsive design
+- 🎨 Clean and simple UI
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+
+---
+
+## 📂 Project Structure
+
+```bash
+todo-list-app/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
